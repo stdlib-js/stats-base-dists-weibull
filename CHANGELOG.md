@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-18)
 
 <section class="bug-fixes">
 
@@ -17,12 +17,28 @@
 
 <!-- /.bug-fixes -->
 
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16662](https://github.com/stdlib-js/stdlib/issues/16662)
+
+</section>
+
+<!-- /.issues -->
+
 <section class="commits">
 
 ### Commits
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
+-   [`1ef3972`](https://github.com/stdlib-js/stdlib/commit/1ef39729f9eeca955397a0d19ca273e227f62c05) - **refactor:** use `constants/float64/nan` in `stats/base/dists/weibull/mean` [(#17288)](https://github.com/stdlib-js/stdlib/pull/17288) _(by Ippili Chinmayi)_
+-   [`a27a6f8`](https://github.com/stdlib-js/stdlib/commit/a27a6f8cdc8bc1b6cc981d3177f43de2b5eee68e) - **chore:** add keyword [(#12942)](https://github.com/stdlib-js/stdlib/pull/12942) _(by Philipp Burckhardt, Athan Reines)_
+-   [`757c4d1`](https://github.com/stdlib-js/stdlib/commit/757c4d1c37442bd048bff1ce2aabe3fdd7ff11e7) - **chore:** fix JavaScript lint errors [(#16672)](https://github.com/stdlib-js/stdlib/pull/16672) _(by Kartik)_
 -   [`09f03dd`](https://github.com/stdlib-js/stdlib/commit/09f03dd17ff939ee738b0cf1f08bdd7b07a3ea0b) - **docs:** fix typo [(#16524)](https://github.com/stdlib-js/stdlib/pull/16524) _(by ItsAbir005)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - **fix:** clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108) _(by Philipp Burckhardt)_
@@ -68,11 +84,13 @@
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Ippili Chinmayi
 -   ItsAbir005
+-   Kartik
 -   Om-A-osc
 -   Philipp Burckhardt
 -   anee3
